@@ -1,25 +1,10 @@
-# Documentation
-
-### Get started
-Here is how you would get the amount of players online
-```py
-
-import erlc
-
-bot = erlc.ERLC(key="INSERT YOUR KEY")
-
-status: erlc.ServerStatus = bot.get_status()
-
-print(f"There are {status.amount_of_players} players currently online!")
-
+# Get everything set up.
+To start, download the `erlclib` folder, and place it in the same directory as your main code.
+It should look like this:
 ```
-
-Here is how you would see players:
-```py
-import erlc
-
-bot = erlc.ERLC(key="INSERT YOUR KEY")
-
-players: list[erlc.Player] = bot.get_players()
-
-print(f"The first player I can see is {players[0].name}.")```
+|   Your Code.py
+|   erlclib \
+|       erlc.py
+|       parts \
+|           etc.
+```
